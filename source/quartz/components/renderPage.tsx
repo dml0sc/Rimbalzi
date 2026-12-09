@@ -22,23 +22,27 @@ interface RenderComponents {
 }
 
 const headerRegex = new RegExp(/h[1-6]/)
+// Personalizzazione Rimbalzi: un timbro diverso a ogni build sugli URL di
+// indice, CSS e script. GitHub Pages serve tutto con max-age=600, e Safari
+// teneva l'indice vecchio: una pagina appena pubblicata aveva il grafo vuoto.
+const BUILD_STAMP = Date.now().toString(36)
 export function pageResources(
   baseDir: FullSlug | RelativeURL,
   staticResources: StaticResources,
 ): StaticResources {
-  const contentIndexPath = joinSegments(baseDir, "static/contentIndex.json")
+  const contentIndexPath = joinSegments(baseDir, "static/contentIndex.json") + `?v=${BUILD_STAMP}`
   const contentIndexScript = `const fetchData = fetch("${contentIndexPath}").then(data => data.json())`
 
   const resources: StaticResources = {
     css: [
       {
-        content: joinSegments(baseDir, "index.css"),
+        content: joinSegments(baseDir, "index.css") + `?v=${BUILD_STAMP}`,
       },
       ...staticResources.css,
     ],
     js: [
       {
-        src: joinSegments(baseDir, "prescript.js"),
+        src: joinSegments(baseDir, "prescript.js") + `?v=${BUILD_STAMP}`,
         loadTime: "beforeDOMReady",
         contentType: "external",
       },
@@ -54,7 +58,7 @@ export function pageResources(
   }
 
   resources.js.push({
-    src: joinSegments(baseDir, "postscript.js"),
+    src: joinSegments(baseDir, "postscript.js") + `?v=${BUILD_STAMP}`,
     loadTime: "afterDOMReady",
     moduleType: "module",
     contentType: "external",

@@ -118,3 +118,7 @@ Rimosso dal layout — H1 deve essere nel markdown del file.
 ---
 
 *Ultimo aggiornamento: 2026-06-11*
+
+## Timbro di build sugli asset (2026-12-09)
+
+`quartz/components/renderPage.tsx`: `?v=<timbro>` su `contentIndex.json`, `index.css`, `prescript.js`, `postscript.js`. GitHub Pages serve con `max-age=600`; Safari teneva l'indice vecchio e una pagina appena pubblicata aveva il grafo vuoto. Insieme: colonna sinistra scorrevole su desktop e iPad (`custom.scss`).
