@@ -460,3 +460,14 @@ body.animation-ready #quartz-body {
     transform: rotateX(0deg) rotateY(0deg) scale(1);
   }
 }
+
+// Colonna sinistra: su schermi da desktop (anche iPad orizzontale) è alta
+// quanto la finestra e sticky; senza scorrimento proprio l'elenco degli
+// elzeviri veniva tagliato in fondo.
+@media all and not ($mobile) {
+  .sidebar.left {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+}
