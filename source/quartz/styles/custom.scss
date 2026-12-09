@@ -471,3 +471,14 @@ body.animation-ready #quartz-body {
     -webkit-overflow-scrolling: touch;
   }
 }
+
+// Schermi touch (iPad): lo scorrimento di un riquadro dentro la pagina non è
+// affidabile. La colonna sinistra smette di essere sticky e scorre con la
+// pagina, così l'elenco si raggiunge scendendo col dito.
+@media (min-width: 801px) and (hover: none) and (pointer: coarse) {
+  .page > #quartz-body .sidebar.left {
+    position: relative;
+    height: auto;
+    overflow-y: visible;
+  }
+}
