@@ -1,8 +1,11 @@
 ---
 title: "Mille pietre della stessa misura"
 semina: 2026-12-09
-cura: 2026-12-09
+cura: 2026-12-10
 ---
+
+![](https://pub-0995c42cdf874781a0787f25a22017ac.r2.dev/leandra/oumnh-cortile-diliff.jpg)
+<p style="font-size: 0.8em; line-height: 1.2; margin-top: -0.75rem; margin-bottom: 2.5rem;">Il cortile dell'Oxford University Museum of Natural History: le colonne sono campioni di pietre decorative. Foto di David Iliff, CC BY-SA 3.0, Wikimedia Commons.</p>
 
 In un deposito del museo di storia naturale di Oxford ci sono cassetti pieni di pietre tutte uguali. Uguali nella misura, s'intende: un parallelepipedo di circa quindici centimetri per sette, lucidato sopra e sui lati. Dentro, ciascuna è diversa da tutte le altre. Sono mille, e le mise insieme a Roma, nei primi decenni dell'Ottocento, un avvocato, Faustino Corsi: prima i marmi degli antichi romani, poi le pietre italiane usate dal Medioevo in poi, infine qualche roccia d'Inghilterra e di Russia. Nel 1827 uno studente inglese, Stephen Jarrett, le comprò e le donò all'Università.
 
@@ -12,5 +15,5 @@ Proprio per questo la collezione ha resistito a chi voleva farne altro. Nel 1831
 
 Il pericolo vero fu un altro, l'oblio. Trasferita nel nuovo museo, la collezione finì in una galleria buia, e alcuni blocchi, a quanto si racconta, finirono a fare da fermaporta: la voce del dizionario tornata sasso. La salvarono un professore di mineralogia, Henry Miers, e una ragazza, Mary Porter, che a Roma aveva imparato ad amare le pietre colorate negli scavi del Foro. Fu lei a tradurre il catalogo di Corsi e a riordinare i cassetti; poi cominciò a far tagliare le pietre nuove del museo alla stessa misura di quelle di Corsi. Il formato era diventato la regola.
 
-Un secolo prima di Corsi, a Roma, un altro collezionista teneva in [[Trenta scatole di gemme finte|trenta scatole]] i doppi di gemme che stavano altrove. Anche lì l'oggetto vero contava meno del suo modo di stare in fila.
+Un secolo prima di Corsi, a Roma, un altro collezionista teneva in [[Trenta scatole di gemme finte|trenta scatole]] i doppi di gemme che stavano altrove, e aveva rilegato i suoi marmi [[Il libro che non si poteva stampare|in un libro che non si poteva stampare]]. Anche lì l'oggetto vero contava meno del suo modo di stare in fila.
 
