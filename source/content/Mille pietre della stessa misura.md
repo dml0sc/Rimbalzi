@@ -15,5 +15,5 @@ Proprio per questo la collezione ha resistito a chi voleva farne altro. Nel 1831
 
 Il pericolo vero fu un altro, l'oblio. Trasferita nel nuovo museo, la collezione finì in una galleria buia, e alcuni blocchi, a quanto si racconta, finirono a fare da fermaporta: la voce del dizionario tornata sasso. La salvarono un professore di mineralogia, Henry Miers, e una ragazza, Mary Porter, che a Roma aveva imparato ad amare le pietre colorate negli scavi del Foro. Fu lei a tradurre il catalogo di Corsi e a riordinare i cassetti; poi cominciò a far tagliare le pietre nuove del museo alla stessa misura di quelle di Corsi. Il formato era diventato la regola, come lo era nelle [[Trenta scatole di gemme finte|scatole di calchi]] del museo di Strozzi, dove l'oggetto vero contava meno del suo modo di stare in fila.
 
-Oggi i cassetti non sono esposti. Si aprono su appuntamento, per chi viene a studiare. Il dizionario c'è ancora; bisogna sapere quale parola cercare.
+Oggi i cassetti non sono esposti. Si aprono su appuntamento, per chi viene a studiare; il museo ne mostra [uno aperto in fotografia](https://www.oum.ox.ac.uk/corsi/contactus.html). Il dizionario c'è ancora; bisogna sapere quale parola cercare.
 
