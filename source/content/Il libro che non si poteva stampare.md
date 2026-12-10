@@ -4,8 +4,8 @@ semina: 2026-12-10
 cura: 2026-12-10
 ---
 
-![](https://pub-0995c42cdf874781a0787f25a22017ac.r2.dev/leandra/vasi-1759-stimmate-palazzo-strozzi.jpg)
-<p style="font-size: 0.8em; line-height: 1.2; margin-top: -0.75rem; margin-bottom: 2.5rem;">Giuseppe Vasi, <em>Chiesa delle Stimmate di S. Francesco</em>, 1759, tav. 179: al n. 1 il Palazzo Strozzi, sede del museo. Pubblico dominio, Wikimedia Commons.</p>
+![](https://pub-0995c42cdf874781a0787f25a22017ac.r2.dev/leandra/vasi-1759-tav179-stimate-rumsey.jpg)
+<p style="font-size: 0.8em; line-height: 1.2; margin-top: -0.75rem; margin-bottom: 2.5rem;">Giuseppe Vasi, <em>Chiesa dell'Archiconfraternita delle Stimate di S. Francesco</em>, 1759, tav. 179: al n. 1 il Palazzo Strozzi, sede del museo. David Rumsey Map Collection, David Rumsey Map Center, Stanford Libraries, CC BY-NC-SA 3.0, via Internet Archive.</p>
 
 Alla fine del Seicento Leone Strozzi, prelato romano di famiglia fiorentina, aveva quasi finito un trattato sui marmi: seicentottantasei carte di nomi, etimologie, colori, cave. In Olanda c'erano letterati pronti a pagare la stampa. Il libro non uscì mai. L'ostacolo, scrive chi ne seguì la sorte, era l'«impressione difficilissima dei marmi»: nessun bulino sapeva rendere una venatura. Il rame dà linee, il marmo non ne ha; la pietra dice tutto con il caso, e il caso non si incide.
 
