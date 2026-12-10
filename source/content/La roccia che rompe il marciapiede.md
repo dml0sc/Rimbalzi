@@ -1,8 +1,11 @@
 ---
 title: "La roccia che rompe il marciapiede"
 semina: 2026-12-09
-cura: 2026-12-09
+cura: 2026-12-10
 ---
+
+![](https://pub-0995c42cdf874781a0787f25a22017ac.r2.dev/leandra/girasole-monti-1951-beic.jpg)
+<p style="font-size: 0.8em; line-height: 1.2; margin-top: -0.75rem; margin-bottom: 2.5rem;">Luigi Moretti, palazzina Il Girasole, viale Bruno Buozzi, Roma, fotografata da Paolo Monti nel 1951 (le crepe sono del negativo). Archivio Paolo Monti, BEIC, CC BY-SA 4.0, Wikimedia Commons.</p>
 
 In viale Bruno Buozzi, ai Parioli, c'è una palazzina che non comincia dal suolo ma da una roccia. È il Girasole, che Luigi Moretti costruisce fra il 1947 e il 1950: blocchi di travertino, ora levigati, ora rigati, ora bocciardati, le fanno da basamento. Chi passa la vede come la descrivono Antonella Bonavita e Maria Clara Ghia: una roccia «che sembra rompere l'asfalto del marciapiede per poi trasformarsi in forme geometriche nella scala di accesso dell'atrio». In una nicchia, un frammento di statua.
 
