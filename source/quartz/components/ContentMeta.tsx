@@ -31,6 +31,15 @@ export default ((opts?: Partial<ContentMetaOptions>) => {
 
       if (fileData.dates) {
         segments.push(<Date date={getDate(cfg, fileData)!} locale={cfg.locale} />)
+        // Leandra: «curato il …» quando la cura (modified) cade in un giorno diverso dalla semina (created); margine di 12 ore contro gli scarti di fuso
+        const { created, modified } = fileData.dates
+        if (created && modified && Math.abs(modified.getTime() - created.getTime()) >= 12 * 3600 * 1000) {
+          segments.push(
+            <span>
+              curato il <Date date={modified} locale={cfg.locale} />
+            </span>,
+          )
+        }
       }
 
       // Display reading time if enabled

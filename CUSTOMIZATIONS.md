@@ -122,3 +122,7 @@ Rimosso dal layout — H1 deve essere nel markdown del file.
 ## Timbro di build sugli asset (2026-12-09)
 
 `quartz/components/renderPage.tsx`: `?v=<timbro>` su `contentIndex.json`, `index.css`, `prescript.js`, `postscript.js`. GitHub Pages serve con `max-age=600`; Safari teneva l'indice vecchio e una pagina appena pubblicata aveva il grafo vuoto. Insieme: colonna sinistra scorrevole su desktop e iPad (`custom.scss`).
+
+## Data di cura nella pagina (2026-12-10)
+
+`quartz/components/ContentMeta.tsx`: accanto alla data di semina compare «curato il …» quando `cura` (letta come `modified` da `lastmod.ts`) cade in un giorno diverso da `semina`. Il publisher aggiorna `cura` a ogni revisione, quindi ogni variazione pubblicata porta la sua data. Richiesta dell'autore: «ogni variazione che facciamo dovremmo dire curato: con la data».
